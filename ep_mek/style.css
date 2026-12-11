@@ -59,7 +59,7 @@ h1.gh{font-size:170px;line-height:.82;margin-top:4px}
 .qcard{border:6px solid var(--ink);background:var(--cream);transform:rotate(-1.2deg)}
 .qcard img{width:100%}
 .qlist{display:flex;flex-direction:column}
-.pq{position:relative;padding:26px 0 26px 70px;border-bottom:3px solid var(--ink)}.pq:first-child{border-top:3px solid var(--ink)}
+.pq{position:relative;padding:26px 0;border-bottom:3px solid var(--ink)}.pq:first-child{border-top:3px solid var(--ink)}
 .qm{position:absolute;left:0;top:22px;font-size:84px;line-height:1;color:var(--red)}
 .pq p{font-size:40px;line-height:1.05}.pq .qattr{margin-top:12px;font-size:15px;letter-spacing:.14em;color:var(--blue)}.pq .qattr a{border-bottom:2px solid var(--blue)}
 /* clip player */
@@ -124,7 +124,7 @@ h1.gh{font-size:170px;line-height:.82;margin-top:4px}
  .chap,.quotes,.clip{padding:56px 16px 0}
  .sides{grid-template-columns:1fr}.sidebox+.sidebox{border-left:0;border-top:6px solid var(--ink)}.sh2 .d{font-size:40px}
  .ch{grid-template-columns:44px minmax(0,1fr) auto;padding:16px;gap:4px 10px}.cn{font-size:28px}.ct b{font-size:23px}.cd{font-size:16px}.lead{display:none}.ctime{font-size:18px}
- .qrow{grid-template-columns:minmax(0,1fr);gap:30px}.pq{padding-left:44px}.qm{font-size:56px}.pq p{font-size:28px}
+ .qrow{grid-template-columns:minmax(0,1fr);gap:30px}.pq{padding-left:0}.qm{font-size:56px}.pq p{font-size:28px}
  .player{grid-template-columns:minmax(0,1fr)}.screen{border-right:0;border-bottom:6px solid var(--cream)}
  .pbtn{width:72px;height:72px}.pbtn:after{left:27px;top:19px;border-left-width:26px;border-top-width:16px;border-bottom-width:16px}
  .pmeta{padding:24px 20px}.pt{font-size:36px}
@@ -447,3 +447,6 @@ h1.gh{font-size:170px;line-height:.82;margin-top:4px}
  .screen{border-right:0;border-bottom:6px solid var(--cream)}
  .screen img{height:auto}
 }
+
+/* mobile header buttons: stack full width so the short "ON X" label keeps one line */
+@media (max-width:820px){.hlinks{flex-direction:column}.hlinks .ticket2{white-space:nowrap}}
