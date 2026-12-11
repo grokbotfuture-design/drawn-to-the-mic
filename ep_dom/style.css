@@ -1,0 +1,449 @@
+/* Episode page, Take A: liner notes / gatefold spread, in the dir6 record-sleeve style. */
+.crumb{padding:16px 44px 0;font-size:13px;letter-spacing:.18em;max-width:1440px;margin:0 auto}
+.crumb a{border-bottom:2px solid var(--ink)}
+.dstamp{display:inline-block;font-family:var(--display);color:var(--blue);border:3px solid var(--blue);padding:2px 9px 0;font-size:15px;letter-spacing:.12em;transform:rotate(-3deg);vertical-align:middle;margin-left:14px;line-height:1.3}
+.dnote{font-size:13px;font-weight:400;color:#555;margin-top:18px;line-height:1.5}
+.sh{font-size:64px;line-height:.9;border-bottom:8px solid var(--ink);padding-bottom:10px;margin-bottom:30px}
+.sh i{font-style:normal;font-size:14px;letter-spacing:.2em;margin-left:20px;vertical-align:middle;color:var(--blue)}
+/* gatefold */
+.gate{max-width:1440px;margin:22px auto 0;padding:0 44px;display:grid;grid-template-columns:minmax(0,1fr) 14px minmax(0,1fr);align-items:stretch}
+.gp{border:6px solid var(--ink);background:#fffbee;position:relative;min-height:660px}
+.left{border-right:0;overflow:hidden;background:var(--paper)}
+.right{border-left:0;padding:54px 56px 44px;display:flex;flex-direction:column;align-items:flex-start}
+.fold{background:linear-gradient(90deg,rgba(0,0,0,.28),rgba(0,0,0,.04) 40%,rgba(255,255,255,.5) 55%,rgba(0,0,0,.22));border-top:6px solid var(--ink);border-bottom:6px solid var(--ink)}
+.sleeve2{position:absolute;left:44px;top:60px;width:470px;height:470px;border:6px solid var(--ink);padding:24px;z-index:2;display:flex;flex-direction:column;gap:18px}
+.sleeve2 .dttm{width:100%;background:var(--cream)}
+.art2{flex:1;position:relative;background:#111;border:5px solid var(--ink);min-height:0;overflow:visible}
+.art2>img{width:100%;height:100%;object-fit:cover;object-position:70% 50%}
+.pfp2{position:absolute!important;width:150px!important;height:150px!important;border-radius:50%;border:5px solid var(--ink);left:-26px;bottom:-30px;background:var(--cream)}
+.sl{display:flex;justify-content:space-between;color:var(--cream);font-size:15px;letter-spacing:.2em}
+.vinyl2{position:absolute;left:300px;top:110px;width:420px;height:420px;border-radius:50%;background:repeating-radial-gradient(circle at center,#111 0 3px,#222 3px 4px,#0c0c0c 4px 7px);z-index:1}
+.vinyl2:after{content:"";position:absolute;inset:0;border-radius:50%;background:conic-gradient(from 20deg,rgba(255,255,255,0),rgba(255,255,255,.14) 10%,rgba(255,255,255,0) 22%,rgba(255,255,255,0) 50%,rgba(255,255,255,.12) 60%,rgba(255,255,255,0) 72%)}
+.label2{position:absolute;right:22px;top:50%;transform:translateY(-50%);width:150px;height:150px;border-radius:50%;background:var(--yellow);border:5px solid var(--ink);display:flex;flex-direction:column;align-items:center;justify-content:center;z-index:2;text-align:center;line-height:1}
+.label2 .d{font-size:30px}.label2 .mono{font-size:12px;letter-spacing:.1em;margin-top:6px}
+.kick2{font-size:14px;letter-spacing:.2em}
+.epno{font-size:44px;line-height:1;margin-top:22px}.epno span{font-size:150px;color:var(--red);letter-spacing:-.03em;margin-left:6px}
+h1.gh{font-size:170px;line-height:.82;margin-top:4px}
+.ghand{font-size:24px;color:var(--blue);margin-top:6px;letter-spacing:.04em}
+.specs{margin-top:26px;width:100%;border-top:4px solid var(--ink);display:grid;grid-template-columns:1fr 1fr}
+.specs div{display:flex;justify-content:space-between;gap:12px;padding:10px 0;border-bottom:2px solid var(--ink);font-size:16px;letter-spacing:.06em}
+.specs div:nth-child(odd){padding-right:22px;border-right:2px solid var(--ink)}.specs div:nth-child(even){padding-left:22px}
+.specs dt{color:#555;font-weight:400}
+.right .ticket{margin-top:30px}
+.sublinks{display:flex;gap:24px;margin-top:26px;font-size:14px;letter-spacing:.12em}.sublinks a{border-bottom:3px solid var(--ink)}
+/* liner notes */
+.liner{max-width:1440px;margin:0 auto;padding:90px 44px 0;display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:64px}
+.lead-p{font-size:28px;line-height:1.35}
+.bigq{margin-top:40px;border-left:12px solid var(--yellow);padding:6px 0 6px 28px}
+.bigq p{font-size:64px;line-height:.98}.bigq .qattr{margin-top:14px;font-size:15px;letter-spacing:.14em;color:var(--blue)}
+.lside{border-left:3px solid var(--ink);padding-left:40px}
+.lh{font-size:15px;letter-spacing:.24em;border-bottom:3px solid var(--ink);padding-bottom:8px;margin-bottom:6px}
+.ln{display:grid;grid-template-columns:120px minmax(0,1fr);gap:14px;padding:14px 0;border-bottom:1px solid #999}
+.lk{font-size:14px;letter-spacing:.14em;color:var(--red);padding-top:4px}.ln p{font-size:19px;font-weight:400;line-height:1.4}
+/* chapters */
+.chap{max-width:1440px;margin:0 auto;padding:90px 44px 0}
+.sides{display:grid;grid-template-columns:1fr 1fr;gap:0;border:6px solid var(--ink)}
+.sidebox+.sidebox{border-left:6px solid var(--ink)}
+.sh2{background:var(--ink);color:var(--cream);display:flex;justify-content:space-between;align-items:baseline;padding:18px 26px}
+.sh2 .d{font-size:54px;color:var(--yellow);line-height:1}.sh2.b .d{color:var(--cream)}
+.sh2 .mono{font-size:14px;letter-spacing:.14em}
+.ch{display:grid;grid-template-columns:64px minmax(0,1fr) 40px auto;gap:4px 16px;align-items:start;padding:20px 26px;border-bottom:2px solid var(--ink);background:#fffbee}
+.ch:last-child{border-bottom:0}
+.cn{font-size:36px;line-height:1;color:var(--red)}
+.ct b{display:block;font-size:28px;line-height:1.05}.cd{display:block;font-size:18px;font-weight:400;line-height:1.4;margin-top:6px;color:#333}
+.lead{border-bottom:3px dotted var(--ink);align-self:end;margin-bottom:8px}
+.ctime{font-size:24px;border-bottom:3px solid var(--yellow)}
+/* quotes */
+.quotes{max-width:1440px;margin:0 auto;padding:90px 44px 0}
+.qrow{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:60px;align-items:start}
+.qcard{border:6px solid var(--ink);background:var(--cream);transform:rotate(-1.2deg)}
+.qcard img{width:100%}
+.qlist{display:flex;flex-direction:column}
+.pq{position:relative;padding:26px 0 26px 70px;border-bottom:3px solid var(--ink)}.pq:first-child{border-top:3px solid var(--ink)}
+.qm{position:absolute;left:0;top:22px;font-size:84px;line-height:1;color:var(--red)}
+.pq p{font-size:40px;line-height:1.05}.pq .qattr{margin-top:12px;font-size:15px;letter-spacing:.14em;color:var(--blue)}.pq .qattr a{border-bottom:2px solid var(--blue)}
+/* clip player */
+.clip{max-width:1440px;margin:0 auto;padding:90px 44px 0}
+.player{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);border:6px solid var(--ink);background:var(--ink);color:var(--cream)}
+.screen{position:relative;background:#000;border-right:6px solid var(--cream)}
+.screen img{width:100%;display:block}
+.pbtn{position:absolute;left:50%;top:50%;width:110px;height:110px;transform:translate(-50%,-50%);background:var(--yellow);border:5px solid var(--ink)}
+.pbtn:after{content:"";position:absolute;left:40px;top:28px;border-left:40px solid var(--ink);border-top:24px solid transparent;border-bottom:24px solid transparent}
+.pdur{position:absolute;right:12px;bottom:12px;background:var(--ink);color:var(--cream);padding:2px 8px;font-size:15px}
+.pmeta{padding:44px 44px 36px;display:flex;flex-direction:column;justify-content:center}
+.pk{font-size:15px;letter-spacing:.2em;color:var(--yellow)}
+.pt{font-size:60px;line-height:.98;margin-top:16px}
+.pbar{height:10px;background:#444;margin-top:34px;position:relative}.pbar span{position:absolute;left:0;top:0;bottom:0;width:0;background:var(--red)}
+.pbar:before{content:"";position:absolute;left:-2px;top:-7px;width:10px;height:24px;background:var(--red)}
+.ptime{margin-top:14px;font-size:14px;font-weight:400;letter-spacing:.08em}
+/* guest CTA */
+.gcta{max-width:1440px;margin:90px auto 0;padding:0 44px}
+.gbanner{border:6px solid var(--ink);border-bottom:0;height:300px;overflow:hidden;background:#111}
+.gbanner img{width:100%;height:100%;object-fit:cover}
+.gbody{border:6px solid var(--ink);background:var(--yellow);display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:30px;align-items:center;padding:26px 34px}
+.gpfp{width:130px;height:130px;border-radius:50%;border:5px solid var(--ink);margin-top:-90px;background:var(--cream);position:relative}
+.gk{font-size:14px;letter-spacing:.2em}
+.gn2{font-size:64px;line-height:.95;margin-top:4px}.gn2 em{font-style:normal;color:var(--blue)}
+.gsub{font-size:24px;margin-top:6px}.gsub a{border-bottom:3px solid var(--ink)}
+.glinks{display:flex;flex-direction:column;gap:12px}
+.ticket2{display:block;background:var(--ink);color:var(--yellow);padding:14px 26px 8px;font-size:26px;text-align:center}
+.ticket2.alt{background:var(--cream);color:var(--ink);border:4px solid var(--ink);padding:10px 22px 4px}
+/* transcript */
+.tx{max-width:1440px;margin:90px auto 0;padding:0 44px}
+.transcript{border:6px solid var(--ink);background:var(--paper)}
+.transcript summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:20px;padding:22px 30px;background:var(--ink);color:var(--cream)}
+.transcript summary::-webkit-details-marker{display:none}
+.transcript summary .d{font-size:44px;line-height:1}
+.sx{font-size:15px;letter-spacing:.14em}.pm{font-style:normal;border:2px solid var(--cream);padding:0 8px;margin-left:8px}
+.tbody{padding:26px 30px 24px}
+.tl_{display:grid;grid-template-columns:90px 90px minmax(0,1fr);gap:12px;padding:10px 0;border-bottom:1px dashed #999;font-size:20px;font-weight:400;line-height:1.45}
+.ts{font-size:16px;color:#555}.sp{font-size:15px;letter-spacing:.1em;color:var(--blue)}.sp.dogame{color:var(--red)}
+.tmore{margin-top:22px;font-size:16px;letter-spacing:.1em}.tmore a{background:var(--yellow);padding:6px 12px;border:3px solid var(--ink)}
+.tnote{margin-top:16px;font-size:13px;font-weight:400;color:#555}
+/* prev / next */
+.pn{max-width:1440px;margin:90px auto 0;padding:0 44px;display:grid;grid-template-columns:minmax(0,1fr) 220px minmax(0,1fr);border-top:8px solid var(--ink);border-bottom:8px solid var(--ink)}
+.pn a{padding:28px 26px;display:flex;flex-direction:column;gap:4px}
+.pn .next{text-align:right;align-items:flex-end}
+.pnc{background:var(--ink);color:var(--cream);text-align:center;align-items:center!important;justify-content:center}
+.pn .mono{font-size:13px;letter-spacing:.16em}.pn b{font-size:56px;line-height:1}.pnc b{font-size:34px;color:var(--yellow)}
+.pn i{font-style:normal;font-size:15px;font-weight:400;color:#444}.pnc i{color:var(--cream)}
+.slip{padding-top:90px}
+@media (max-width:820px){
+ .crumb{padding:12px 16px 0;font-size:11px}
+ .sh{font-size:38px;border-bottom-width:6px}.sh i{display:block;margin:8px 0 0}
+ .gate{padding:0 16px;grid-template-columns:minmax(0,1fr)}.fold{display:none}
+ .gp{min-height:0}.left{border-right:6px solid var(--ink);border-bottom:0;height:330px}.right{border-left:6px solid var(--ink);border-top:0;padding:28px 20px 28px}
+ .sleeve2{left:16px;top:22px;width:250px;height:250px;padding:12px;gap:9px}.sl{font-size:10px}
+ .pfp2{width:76px!important;height:76px!important;border-width:3px;left:-12px;bottom:-16px}
+ .vinyl2{left:auto;right:-30px;top:60px;width:210px;height:210px}.label2{width:80px;height:80px;right:12px;border-width:3px}.label2 .d{font-size:17px}.label2 .mono{font-size:8px}
+ .epno{font-size:30px}.epno span{font-size:96px}h1.gh{font-size:96px}.ghand{font-size:19px}
+ .specs{grid-template-columns:1fr}.specs div:nth-child(odd){padding-right:0;border-right:0}.specs div:nth-child(even){padding-left:0}.specs div{font-size:14px}
+ .sublinks{flex-wrap:wrap;gap:14px;font-size:12px}
+ .liner{padding:56px 16px 0;grid-template-columns:minmax(0,1fr);gap:36px}.lead-p{font-size:22px}.bigq p{font-size:40px}
+ .lside{border-left:0;padding-left:0;border-top:3px solid var(--ink);padding-top:20px}.ln{grid-template-columns:92px minmax(0,1fr)}
+ .chap,.quotes,.clip{padding:56px 16px 0}
+ .sides{grid-template-columns:1fr}.sidebox+.sidebox{border-left:0;border-top:6px solid var(--ink)}.sh2 .d{font-size:40px}
+ .ch{grid-template-columns:44px minmax(0,1fr) auto;padding:16px;gap:4px 10px}.cn{font-size:28px}.ct b{font-size:23px}.cd{font-size:16px}.lead{display:none}.ctime{font-size:18px}
+ .qrow{grid-template-columns:minmax(0,1fr);gap:30px}.pq{padding-left:44px}.qm{font-size:56px}.pq p{font-size:28px}
+ .player{grid-template-columns:minmax(0,1fr)}.screen{border-right:0;border-bottom:6px solid var(--cream)}
+ .pbtn{width:72px;height:72px}.pbtn:after{left:27px;top:19px;border-left-width:26px;border-top-width:16px;border-bottom-width:16px}
+ .pmeta{padding:24px 20px}.pt{font-size:36px}
+ .gcta{padding:0 16px;margin-top:56px}.gbanner{height:150px}
+ .gbody{grid-template-columns:auto minmax(0,1fr);gap:16px;padding:18px}.gpfp{width:84px;height:84px;margin-top:-60px}
+ .gn2{font-size:36px}.gsub{font-size:19px}.glinks{grid-column:1/-1;flex-direction:row;flex-wrap:wrap}.ticket2{font-size:20px;flex:1}
+ .tx{padding:0 16px;margin-top:56px}.transcript summary{padding:16px;flex-direction:column;align-items:flex-start;gap:8px}.transcript summary .d{font-size:32px}
+ .tbody{padding:16px}.tl_{grid-template-columns:64px minmax(0,1fr);font-size:17px}.tl_ .txx{grid-column:1/-1}
+ .pn{margin:56px 16px 0;padding:0;grid-template-columns:1fr 1fr}.pn a{padding:18px 14px}.pn b{font-size:34px}
+ .pnc{grid-column:1/-1;grid-row:2}.pn .mono{font-size:10px}
+}
+
+@media (max-width:820px){.gbody{grid-template-columns:minmax(0,1fr)}.gbody>div{min-width:0}.gn2 em{word-break:break-word}}
+@media (max-width:820px){.pn{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.pn a{min-width:0}}
+/* refinements */
+.qcard{position:relative}
+.qcard:before,.qcard:after{content:"";position:absolute;width:120px;height:34px;background:rgba(250,183,12,.78);border-left:2px dashed rgba(0,0,0,.25);border-right:2px dashed rgba(0,0,0,.25);z-index:2}
+.qcard:before{top:-16px;left:-34px;transform:rotate(-38deg)}
+.qcard:after{bottom:-16px;right:-34px;transform:rotate(-38deg)}
+.sidebox{display:flex;flex-direction:column}
+.ch{flex:1}
+.sideend{margin-top:auto;padding:22px 26px;font-size:14px;letter-spacing:.2em;color:#666;border-top:2px dashed var(--ink);background:#fffbee}
+.pbtn{left:auto;right:26px;top:auto;bottom:44px;transform:none}
+@media (max-width:820px){.qcard:before,.qcard:after{width:80px;height:26px}.qcard:before{left:-14px}.qcard:after{right:-14px}}
+.pbtn{right:22px;bottom:44px;width:84px;height:84px;border-width:4px}.pbtn:after{left:30px;top:21px;border-left-width:30px;border-top-width:19px;border-bottom-width:19px}
+@media (max-width:820px){.pbtn{width:60px;height:60px;right:14px;bottom:34px}.pbtn:after{left:22px;top:15px;border-left-width:22px;border-top-width:14px;border-bottom-width:14px}}
+
+/* ================= sleeve_style variants (ep_a1, ep_a2, ep_a3) =================
+   Geometry (desktop, relative to the left gatefold leaf, inner width ~662px):
+   The record centre must sit to the right of the sleeve's right edge by at least the label radius, or the sleeve covers the label.
+   sleeve 330x330 at left 20 -> right edge 350.  record 410x410 at left 244 -> centre x 449, right edge 654.
+   label 164px (40% of the record) -> spans 367..531: 17px clear of the sleeve, centred on the record, spindle hole in the middle. */
+.sv .left{overflow:hidden}
+.sv .sleeve2{left:20px;top:165px;width:330px;height:330px;padding:16px;gap:12px;z-index:2}
+.sv .vinyl2{left:244px;top:125px;width:410px;height:410px;display:flex;align-items:center;justify-content:center}
+.sv .art2{overflow:visible}
+.vl{position:relative;width:164px;height:164px;border-radius:50%;z-index:3;display:flex;align-items:center;justify-content:center;box-shadow:0 0 0 3px rgba(0,0,0,.55)}
+.hole{position:absolute;left:50%;top:50%;width:16px;height:16px;margin:-8px 0 0 -8px;border-radius:50%;background:var(--cream);border:2px solid #0b0b0b;z-index:5}
+.ringtxt{position:absolute;inset:0;width:100%;height:100%;z-index:4}
+/* a1: picture label from the guest PFP, ring text on a dark band */
+.vl-pfp{background:#0b0b0b;border:3px solid #0b0b0b;overflow:hidden}
+.vl-pfp img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;border-radius:50%}
+.vl-pfp .vlring{position:absolute;inset:0;border-radius:50%;background:radial-gradient(circle,transparent 0 56px,rgba(0,0,0,.82) 57px 100%)}
+.vl-pfp .hole{border-color:#0b0b0b;box-shadow:0 0 0 7px rgba(0,0,0,.82)}
+/* a2: black label, yellow ring text */
+.vl-ring{background:#0b0b0b;border:3px solid #0b0b0b}
+.vl-ring:before{content:"";position:absolute;inset:7px;border-radius:50%;border:1.5px solid rgba(250,183,12,.7)}
+.vl-ring:after{content:"";position:absolute;width:64px;height:64px;border-radius:50%;border:1.5px solid rgba(250,183,12,.7)}
+.vlmid{position:absolute;top:30px;left:0;right:0;text-align:center;color:var(--cream);font-size:11px;line-height:1.15;letter-spacing:.12em;z-index:4}
+.vl-ring .hole{border-color:#0b0b0b;box-shadow:0 0 0 5px #0b0b0b}
+/* a3: classic cream printed label */
+.vl-classic{background:#f3ead0;border:3px solid #0b0b0b;flex-direction:column;color:#0b0b0b}
+.vl-classic:before{content:"";position:absolute;inset:6px;border-radius:50%;border:2px solid var(--red)}
+.vl-classic:after{content:"";position:absolute;inset:11px;border-radius:50%;border:1px solid var(--blue)}
+.vc-top{position:absolute;top:24px;font-size:10px;letter-spacing:.18em;color:var(--blue)}
+.vc-name{font-size:34px;line-height:1;margin-top:-30px}
+.vc-ep{position:absolute;top:108px;font-size:10px;letter-spacing:.14em}
+.vc-cat{position:absolute;bottom:22px;font-size:8.5px;letter-spacing:.1em;color:#444}
+.vl-classic .hole{box-shadow:0 0 0 4px #f3ead0}
+/* a1 sleeve: black corner sticker with the DTTM wordmark */
+.sb-corner{align-self:flex-start;background:#0b0b0b;padding:9px 14px 8px;transform:rotate(-2.5deg);margin:-4px 0 0 -4px;border:2px solid #0b0b0b;outline:2px solid rgba(255,255,255,.0)}
+.sb-corner{display:flex;flex-direction:column;color:var(--yellow);line-height:.92;font-size:24px;letter-spacing:.02em;text-align:center}
+.sb-corner em{font-style:normal;color:var(--cream)}
+.st-a1 .art2{margin-top:2px}
+/* a2 sleeve: catalog strip along the bottom edge */
+.st-a2{padding-bottom:0;overflow:hidden}
+.sb-strip{margin:0 -18px;background:#0b0b0b;color:var(--cream);display:flex;align-items:center;justify-content:space-between;gap:8px;padding:9px 14px 7px;font-size:10px;letter-spacing:.1em;border-top:3px solid var(--ink)}
+.sb-strip b{color:var(--yellow);font-size:18px;letter-spacing:.04em}
+/* a3 sleeve: round yellow hype sticker */
+.hype{position:absolute;right:-34px;top:-26px;width:128px;height:128px;border-radius:50%;background:var(--yellow);border:3px solid #0b0b0b;z-index:4;display:flex;align-items:center;justify-content:center;transform:rotate(8deg)}
+.hype:before{content:"";position:absolute;inset:5px;border-radius:50%;border:1.5px solid #0b0b0b}
+.hc{display:flex;flex-direction:column;align-items:center;line-height:.9;margin-top:6px}
+.hc b{font-size:13px}.hc .hn{font-size:34px}.hc i{font-style:normal;font-size:10px;letter-spacing:.16em;margin-top:3px}
+@media (max-width:820px){
+ .sv .left{height:330px}
+ .sv .sleeve2{left:12px;top:62px;width:236px;height:236px;padding:10px;gap:8px}
+ .sv .vinyl2{left:140px;top:72px;width:250px;height:250px}
+ .sv .vl{width:100px;height:100px}
+ .sv .hole{width:10px;height:10px;margin:-5px 0 0 -5px}
+ .sb-corner{padding:5px 8px 4px}.sb-corner img{width:84px}
+ .sb-strip{margin:0 -10px;padding:5px 8px 4px;font-size:7px;gap:4px}.sb-strip b{font-size:12px}.sb-strip span:nth-child(3),.sb-strip span:nth-child(5){display:none}
+ .hype{width:78px;height:78px;right:-18px;top:-16px;border-width:2px}.hc b{font-size:9px}.hc .hn{font-size:21px}.hc i{font-size:7px}
+ .vl-pfp .vlring{background:radial-gradient(circle,transparent 0 32px,rgba(0,0,0,.82) 33px 100%)}
+ .vc-name{font-size:20px;margin-top:-18px}.vc-top{top:15px;font-size:6px}.vc-ep{top:63px;font-size:6px}.vc-cat{bottom:13px;font-size:5px}
+ .vlmid{top:18px;font-size:7px}
+}
+/* variant refinements */
+.sb-strip span{white-space:nowrap}
+.sb-strip span:nth-of-type(2){color:var(--yellow)}
+@media (max-width:820px){
+ /* mobile leaf inner width ~346px: sleeve 204 at left 10 -> right 214; record 230 at left 112 -> centre 227, right 342;
+    label 92 -> spans 181..273 (but the sleeve covers up to 214) */
+ .sv .sleeve2{left:6px;top:86px;width:158px;height:158px;padding:8px;gap:6px}
+ .sv .vinyl2{left:98px;top:58px;width:240px;height:240px}
+ .sv .vl{width:88px;height:88px}
+ .sb-corner{font-size:14px;padding:5px 8px 4px}
+ .sb-strip{font-size:6px;letter-spacing:.04em;padding:4px 6px 3px}.sb-strip b{font-size:10px}
+ .sb-strip span:nth-of-type(2),.sb-strip span:nth-of-type(4){display:none}
+ .st-a2{padding-bottom:0}
+}
+@media (max-width:820px){
+ .sv .sl{font-size:8px;letter-spacing:.08em;gap:4px;white-space:nowrap}
+ .sv .pfp2{width:58px!important;height:58px!important;border-width:3px;left:-10px;bottom:-12px}
+ .sv .sb-strip{font-size:5.5px;padding:4px 5px 3px}
+}
+
+/* ================= sleeve takes ep_s1, ep_s2, ep_s3 (all use the a2 black ring-text label) =================
+   Same sleeve/record geometry as a1-a3 (sleeve 330 at left 20, record 410 at left 244), so the a2 label stays centred
+   and clear of the sleeve. The art gains room inside the sleeve instead: no blue frame padding, no big PFP. */
+.sw .sleeve2{left:20px;top:165px;width:330px;height:330px;padding:0;gap:0;border:6px solid var(--ink);overflow:hidden;display:block}
+.sw .sa{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+.sw .pfpb{position:absolute;width:64px;height:64px;border-radius:50%;object-fit:cover;border:3px solid var(--cream);z-index:6}
+/* s1: full-bleed art + gradient scrims */
+.sv-bleed .scrim-t{position:absolute;left:0;right:0;top:0;height:92px;background:linear-gradient(180deg,rgba(0,0,0,.72),rgba(0,0,0,0));z-index:3}
+.sv-bleed .scrim-b{position:absolute;left:0;right:0;bottom:0;height:80px;background:linear-gradient(0deg,rgba(0,0,0,.7),rgba(0,0,0,0));z-index:3}
+.st-top,.st-bot{position:absolute;left:16px;right:16px;display:flex;justify-content:space-between;z-index:4;font-size:13px;letter-spacing:.22em}
+.st-top{top:14px;color:var(--yellow)}
+.st-bot{bottom:12px;color:var(--cream);font-size:11px;letter-spacing:.18em}
+.sv-bleed .pfpb{left:16px;bottom:40px}
+/* s2: cream printed border */
+.sv-cream{background:#f6eed8!important;display:flex!important;flex-direction:column;padding:0 16px!important}
+.cr-top{display:flex;justify-content:space-between;align-items:center;height:34px;font-size:12px;letter-spacing:.24em;color:var(--ink);padding-top:4px}
+.cr-top span:first-child{color:var(--blue)}
+.cr-art{position:relative;flex:1;min-height:0;border:2px solid var(--ink);overflow:hidden}
+.cr-bot{position:relative;display:flex;align-items:center;gap:12px;height:46px;font-size:11px;letter-spacing:.12em;padding-left:50px}
+.cr-bot .pfpb{position:absolute;left:0;top:50%;margin-top:-19px;width:38px;height:38px;border:2px solid var(--ink)}
+.cr-bot .cr-r{margin-left:auto;color:#444}
+/* s3: full-bleed art + translucent blue catalog strip */
+.sv-tint .scrim-t.soft{position:absolute;left:0;right:0;top:0;height:80px;background:linear-gradient(180deg,rgba(0,0,0,.55),rgba(0,0,0,0));z-index:3}
+.tint-strip{position:absolute;left:0;right:0;bottom:0;height:40px;display:flex;align-items:center;justify-content:space-between;padding:0 16px;background:rgba(1,73,169,.72);color:var(--cream);font-size:12px;letter-spacing:.2em;z-index:4;border-top:1px solid rgba(255,255,255,.35)}
+.tint-strip span:first-child{color:var(--yellow)}
+.sv-tint .pfpb{left:16px;top:16px;transform:rotate(-6deg);border-color:var(--cream);box-shadow:0 0 0 1px rgba(0,0,0,.4)}
+@media (max-width:820px){
+ .sw .sleeve2{left:6px;top:86px;width:158px;height:158px;border-width:4px}
+ .sw .pfpb{width:34px;height:34px;border-width:2px}
+ .st-top,.st-bot{left:8px;right:8px;font-size:7px;letter-spacing:.14em}.st-top{top:7px}.st-bot{bottom:6px}
+ .sv-bleed .scrim-t{height:44px}.sv-bleed .scrim-b{height:38px}
+ .sv-bleed .pfpb{left:8px;bottom:20px}
+ .sv-cream{padding:0 7px!important}.cr-top{height:18px;font-size:6.5px;letter-spacing:.16em}
+ .cr-bot{height:24px;padding-left:26px;font-size:6px;gap:6px}.cr-bot .pfpb{width:20px;height:20px;margin-top:-10px}
+ .tint-strip{height:20px;font-size:6px;padding:0 7px;letter-spacing:.12em}.sv-tint .scrim-t.soft{height:38px}
+ .sv-tint .pfpb{left:8px;top:8px}
+}
+.cr-short{display:none}
+@media (max-width:820px){.cr-long{display:none}.cr-short{display:inline}.cr-bot{white-space:nowrap}.cr-bot .mono{white-space:nowrap}}
+
+/* ================= final (s2 cream border, cleaned up) =================
+   Sleeve top border: only "DRAWN TO THE MIC", centred. Bottom border: small PFP + guest name, one line.
+   Record label: a2 black ring label without the white "DTTM / 002" centre text. */
+.sv-final .cr-top{justify-content:center}
+.sv-final .cr-top span:first-child{letter-spacing:.3em;padding-left:.3em}
+.sv-final .cr-bot{white-space:nowrap}
+.sv-final .cr-bot .mono{white-space:nowrap}
+
+/* ================= final page: centre the sleeve + record group in its panel ================= */
+.sfc .sleeve2{left:14.5px;top:210.3px}
+.sfc .vinyl2{left:238.5px;top:170.3px}
+@media (max-width:820px){
+ .sfc .sleeve2{left:7px;top:70px}
+ .sfc .vinyl2{left:99px;top:42px}
+}
+
+/* ================= header directions H1 / H2 / H3 (ep_h1, ep_h2, ep_h3) =================
+   The guest follow banner becomes the page header, right under the breadcrumb. */
+.hhdr{max-width:1440px;margin:18px auto 0;padding:0 44px;position:relative}
+.hbanner{border:6px solid var(--ink);border-bottom:0;height:400px;overflow:hidden;background:#111;position:relative;z-index:2}
+.hbanner img{width:100%;height:100%;object-fit:cover;object-position:50% 50%;display:block}
+.hbody{border:6px solid var(--ink);background:var(--yellow);display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:34px;align-items:center;padding:28px 38px;position:relative;z-index:2}
+.hpfp{width:150px;height:150px;border-radius:50%;border:5px solid var(--ink);margin-top:-104px;background:var(--cream);position:relative}
+.hk{font-size:15px;letter-spacing:.2em}
+.hn{font-size:64px;line-height:.95;margin-top:4px;white-space:nowrap}.hn em{font-style:normal;color:var(--blue)}
+.hsub{font-size:26px;margin-top:6px}.hsub a{border-bottom:3px solid var(--ink)}
+.hlinks{display:flex;flex-direction:column;gap:12px}
+
+/* title strip right under the banner: episode, date, replay ticket */
+.tstrip{max-width:1440px;margin:0 auto;padding:0 44px;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr) auto;gap:0;align-items:stretch}
+.tstrip>div,.tstrip>dl{border:6px solid var(--ink);border-top:0;background:#fffbee}
+.tsl{padding:26px 34px 28px;border-right:0!important}
+.tsh{font-size:128px;line-height:.82;margin-top:6px}
+.tsl .kick2{font-size:14px;letter-spacing:.2em}
+.tspecs{margin-top:0;border-left:0!important;border-right:0!important;padding:22px 30px;align-self:stretch;display:grid;grid-template-columns:1fr;align-content:center}
+.tspecs div:nth-child(odd){padding-right:0;border-right:0}.tspecs div:nth-child(even){padding-left:0}
+.tsr{border-left:0!important;padding:26px 34px;display:flex;flex-direction:column;justify-content:center;align-items:flex-start}
+.tsr .ticket{margin-top:0}
+.tsr .sublinks{margin-top:22px;flex-wrap:wrap;gap:14px 20px}
+
+/* H1: listen / replay section with the sleeve + record as a smaller accent */
+.listen{max-width:1440px;margin:0 auto;padding:90px 44px 0}
+.lgrid{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,6fr);border:6px solid var(--ink);background:var(--paper)}
+.lart{position:relative;height:500px;border-right:6px solid var(--ink);overflow:hidden}
+.lart .sleeve2{left:40px;top:80px;width:290px;height:290px}
+.lart .vinyl2{left:236px;top:72px;width:360px;height:360px}
+.lart .vl{width:144px;height:144px}
+.linfo{padding:48px 44px;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;background:#fffbee}
+.llead{font-size:28px;line-height:1.35;margin-top:14px;max-width:520px}
+.linfo .ticket{margin-top:30px}
+
+/* H2: record peeking out from behind the top-right corner of the banner.
+   The record sits behind the banner (z-index 1 vs 2); its top arc and the label's upper ring show above the banner's top edge. */
+.hhdr.h2{margin-top:120px}
+.h2 .hrec{position:absolute;right:70px;top:-104px;width:420px;height:420px;z-index:0}
+.h2 .hrec .vinyl2{position:absolute;left:0;top:0;width:420px;height:420px;display:flex;align-items:center;justify-content:center}
+.h2 .hrec .vl{width:168px;height:168px}
+
+/* compact closing follow bar */
+.fcompact{max-width:1440px;margin:90px auto 0;width:auto;display:grid;grid-template-columns:auto auto minmax(0,1fr) auto;gap:24px;align-items:center;
+  border:6px solid var(--ink);background:var(--yellow);padding:16px 26px;margin-left:44px;margin-right:44px}
+.fpfp{width:64px;height:64px;border-radius:50%;border:4px solid var(--ink);background:var(--cream)}
+.fn{font-size:40px;line-height:1}.fn em{font-style:normal;color:var(--blue)}
+.fsite{font-size:16px;letter-spacing:.06em}.fsite a{border-bottom:2px solid var(--ink)}
+.flinks{display:flex;gap:12px}
+.flinks .ticket2{font-size:20px;padding:11px 20px 6px}
+.flinks .ticket2.alt{padding:7px 16px 2px}
+
+@media (max-width:820px){
+ .hhdr{padding:0 16px;margin-top:14px}
+ .hbanner{height:190px}
+ .hbody{grid-template-columns:minmax(0,1fr);gap:10px;padding:16px 18px 20px}
+ .hbody>div{min-width:0}
+ .hpfp{width:88px;height:88px;border-width:4px;margin-top:-60px}
+ .hk{font-size:10px;letter-spacing:.14em}
+ .hk{font-size:12px}.hn{font-size:40px;white-space:normal}.hn em{word-break:normal}.hsub{font-size:18px}
+ .hlinks{grid-column:1/-1;flex-direction:row;flex-wrap:wrap}.hlinks .ticket2{flex:1;font-size:18px}
+ .tstrip{padding:0 16px;grid-template-columns:minmax(0,1fr)}
+ .tsl{padding:20px;border-right:6px solid var(--ink)!important;border-bottom:0!important}
+ .tsh{font-size:84px}
+ .tspecs{border-left:6px solid var(--ink)!important;border-right:6px solid var(--ink)!important;border-bottom:0!important;padding:8px 20px}
+ .tsr{border-left:6px solid var(--ink)!important;padding:20px}
+ .listen{padding:56px 16px 0}
+ .lgrid{grid-template-columns:minmax(0,1fr)}
+ .lart{height:300px;border-right:0;border-bottom:6px solid var(--ink)}
+ .lart .sleeve2{left:14px;top:62px;width:158px;height:158px;border-width:4px}
+ .lart .vinyl2{left:104px;top:34px;width:240px;height:240px}
+ .linfo{padding:26px 20px}.llead{font-size:21px}
+ .hhdr.h2{margin-top:64px}
+ .h2 .hrec{right:26px;top:-52px;width:170px;height:170px}
+ .h2 .hrec .vinyl2{width:170px;height:170px}
+ .h2 .hrec .vl{width:70px;height:70px}
+ .fcompact{margin:56px 16px 0;grid-template-columns:auto minmax(0,1fr);gap:12px 16px;padding:14px 16px}
+ .fn{font-size:30px}.fpfp{width:52px;height:52px}
+ .fsite{grid-column:1/-1}.flinks{grid-column:1/-1}.flinks .ticket2{flex:1;text-align:center}
+}
+
+/* compact follow bar on mobile: keep each button label on one line */
+@media (max-width:820px){ .flinks{flex-direction:column} .flinks .ticket2{white-space:nowrap;font-size:18px;text-align:center} }
+
+/* ================= H1b: simplified top area + single timeline (ep_h1b) ================= */
+.mock-bar{font-size:11px;padding:3px 12px;letter-spacing:.1em}
+.mast{padding-top:18px;padding-bottom:14px}
+.mast nav{font-size:15px}
+.hhdr{margin-top:26px}
+.hk{font-size:17px;letter-spacing:.04em;font-weight:400}
+.hbody{padding:26px 38px}
+
+/* title strip: kicker, big name, one meta line | listen ticket + jump links */
+.tstrip.h1b{grid-template-columns:minmax(0,1fr) auto}
+.tstrip.h1b .tsl{border-right:0!important;padding:28px 38px 30px;display:flex;flex-direction:column;justify-content:center}
+.kick3{font-size:26px;letter-spacing:.08em;color:var(--blue);line-height:1}
+.tstrip.h1b .tsh{font-size:140px;margin-top:8px}
+.tmeta{font-size:19px;letter-spacing:.04em;margin-top:12px}
+.tstrip.h1b .tsr{padding:28px 38px;align-items:flex-start;border-left:6px solid var(--ink)!important}
+.ticket.solo{display:inline-flex;-webkit-mask:radial-gradient(circle 11px at 0 50%,transparent 98%,#000) left/100% 100% no-repeat,radial-gradient(circle 11px at 100% 50%,transparent 98%,#000) right/100% 100% no-repeat;mask:radial-gradient(circle 11px at 0 50%,transparent 98%,#000) left/100% 100% no-repeat,radial-gradient(circle 11px at 100% 50%,transparent 98%,#000) right/100% 100% no-repeat}
+.ticket.solo .tmain{border-right:0;padding:22px 40px 16px;font-size:30px}
+.tstrip.h1b .sublinks{font-size:16px;gap:22px}
+
+/* listen section */
+.linfo{justify-content:center}
+
+/* timeline: one continuous list */
+.sides.tl{grid-template-columns:minmax(0,1fr)}
+.sides.tl .ch{grid-template-columns:72px minmax(0,1fr) 60px auto;padding:22px 30px}
+.sides.tl .sidebox .ch:last-child{border-bottom:0}
+
+.fcompact{grid-template-columns:auto minmax(0,1fr) auto}
+
+@media (max-width:820px){
+ .mock-bar{font-size:9px;padding:3px 8px}
+ .mast nav{font-size:13px}
+ .hk{font-size:15px}
+ .tstrip.h1b{grid-template-columns:minmax(0,1fr)}
+ .tstrip.h1b .tsl{padding:22px 20px;border-right:6px solid var(--ink)!important;border-bottom:0!important}
+ .kick3{font-size:20px}
+ .tstrip.h1b .tsh{font-size:92px}
+ .tmeta{font-size:15px}
+ .tstrip.h1b .tsr{border-left:6px solid var(--ink)!important;border-top:3px solid var(--ink)!important;padding:20px}
+ .ticket.solo .tmain{font-size:24px;padding:18px 30px 12px}
+ .tstrip.h1b .sublinks{font-size:14px;gap:12px 16px}
+ .sides.tl .ch{grid-template-columns:44px minmax(0,1fr) auto;padding:16px}
+}
+
+/* ===== data-driven episode template (build_episode.py): per-guest knobs, no effect when unset ===== */
+.tstrip.h1b .tsh{font-size:var(--tsh,140px)}
+.hn{font-size:var(--hn,64px)}
+.fn{font-size:var(--fn,40px)}
+.tstrip.h1b .tsl{min-width:0}
+.tsh{overflow-wrap:anywhere}
+/* poster-only clip (no audiogram cut yet): no play button, no timer, no progress bar */
+.player.noaudio .pbar,.player.noaudio .pdur,.player.noaudio .pbtn{display:none}
+.player.noaudio .ptime{margin-top:18px}
+@media (max-width:820px){
+ .tstrip.h1b .tsh{font-size:var(--tshm,92px)}
+ .hn{font-size:var(--hnm,40px)}
+ .fn{font-size:var(--fnm,30px)}
+}
+
+/* title strip centered (class .tc, set when "title_align" is not "left") */
+.tstrip.h1b.tc .tsl{align-items:center;text-align:center}
+.tstrip.h1b.tc .tsr{align-items:center;text-align:center}
+.tstrip.h1b.tc .tsr .sublinks{justify-content:center}
+
+/* clip: poster fills its panel when the text panel beside it is taller (square poster + long quote,
+   or narrow two-column widths). The panel takes the poster's own cream, and the poster is scaled to fit
+   (object-fit: contain), so no black gap and nothing of the poster is cropped. */
+.screen{background:#fffdf3}
+.screen img{height:100%;object-fit:contain;object-position:50% 50%}
+/* narrow two-column widths (tablets / small laptop windows): the poster column gets too narrow for a
+   side-by-side clip, so stack it like mobile (poster on top, clip text below, no gap). */
+@media (min-width:821px) and (max-width:1199px){
+ .player{grid-template-columns:minmax(0,1fr)}
+ .screen{border-right:0;border-bottom:6px solid var(--cream)}
+ .screen img{height:auto}
+}
